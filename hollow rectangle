@@ -1,0 +1,8 @@
+
+N = int(input("enter the number of rows:"))
+for i in range(N):
+    if i==0 or i== N-1:
+        print("* * * * *")
+    else:
+        print("* *")    
+        
